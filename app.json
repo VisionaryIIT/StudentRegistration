@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "EstateApp",
-    "slug": "EstateApp",
+    "name": "StudentRegistration",
+    "slug": "StudentRegistration",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "estateapp",
+    "icon": "./assets/images/kribb.png",
+    "scheme": "studentregistration",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -23,18 +23,20 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler":"metro"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/splash.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff",
           "dark": {
+            "image": "./assets/images/splash.png",
             "backgroundColor": "#000000"
           }
         }
