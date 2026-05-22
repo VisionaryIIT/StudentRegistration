@@ -1,7 +1,9 @@
 import { Tabs } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
+import {useUserStore} from "@/store/userStore";
 
 export default function TabLayout() {
+  const isAdmin=useUserStore(state=>state.isAdmin)
   return (
     <Tabs
       screenOptions={{
@@ -16,7 +18,7 @@ export default function TabLayout() {
           tabBarIcon: ({ color, focused }) => (
             <Ionicons name={focused ? "home" : "home-outline"} size={22} color={color} />
           ),
-        }}
+        }} 
       />
       <Tabs.Screen
         name="search"
@@ -27,6 +29,18 @@ export default function TabLayout() {
           ),
         }}
       />
+      {isAdmin &&(
+        <Tabs.Screen name="create"
+        options={{
+          title: "Add Property",
+          tabBarIcon: ({ color, focused }) => (
+            <Ionicons name={focused ? "add-circle" : "add-circle-outline"} size={22} color={color} />
+          ),
+        }}/>
+      )
+
+      }
+
       <Tabs.Screen
         name="saved"
         options={{

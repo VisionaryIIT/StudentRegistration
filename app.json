@@ -6,6 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/images/kribb.png",
     "scheme": "studentregistration",
+    "jsEngine": "jsc",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
